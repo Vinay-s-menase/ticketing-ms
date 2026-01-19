@@ -8,8 +8,8 @@ declare global {
 jest.mock("../natsWrapper");
 
 let mongo: MongoMemoryServer;
-process.env.STRIPE_SECRET =
-  "sk_test_51SpQck3P7kFlbVnpaZnIh9O7CBrcPUDxgKFWdo9k7DO7NnCwDoobw2u4OOTjaY3PEDWHdiqCU1Gu0IGjxeCnZJio0076nyV7EP";
+// process.env.STRIPE_SECRET =
+//   "sk_test_51SpQck3P7kFlbVnpaZnIh9O7CBrcPUDxgKFWdo9k7DO7NnCwDoobw2u4OOTjaY3PEDWHdiqCU1Gu0IGjxeCnZJio0076nyV7EP";
 
 beforeAll(async () => {
   process.env.JWT_KEY = "sdsc";
